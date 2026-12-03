@@ -9,7 +9,7 @@ A Python example that starts an outbound SIP call from a LiveKit room and runs a
 - Runs a voice pipeline with Deepgram `nova-2-phonecall` speech recognition, OpenAI language and speech services, and Silero VAD.
 - Includes function-call examples for ending a call, checking sample availability, confirming an appointment, and detecting voicemail.
 
-Appointment details and availability are hard-coded examples; confirmation does not connect to a calendar or booking service. This repository is based on the example at [kylecampbell/livekit-outbound-caller-agent](https://github.com/kylecampbell/livekit-outbound-caller-agent); retain that upstream attribution and verify differences before presenting the implementation as original work.
+Appointment details and availability are hard-coded examples; confirmation does not connect to a calendar or booking service.
 
 ## Setup
 
@@ -33,3 +33,7 @@ python -m pytest -q tests
 ```
 
 Tests do not place calls or exercise external provider services.
+
+## Credits
+
+Based on [kylecampbell/livekit-outbound-caller-agent](https://github.com/kylecampbell/livekit-outbound-caller-agent).
